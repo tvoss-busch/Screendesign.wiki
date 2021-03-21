@@ -1,1 +1,1 @@
-hr
+[Styleguide](file:///C:/Users/Nice_TrEx_/Desktop/Neuer%20Ordner/sd-202021-styleguide-voß-busch-russmann.svg)
