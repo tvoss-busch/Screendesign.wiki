@@ -1,1 +1,1 @@
-[Styleguide](https://raw.githubusercontent.com/tvoss-busch/Screendesign/blob/main/sd-202021-styleguide-voß-busch-russmann.svg?sanitize=true)
+![](https://github.com/tvoss-busch/Screendesign/blob/main/sd-202021-styleguide-voß-busch-russmann.svg)
